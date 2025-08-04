@@ -1,0 +1,14 @@
+# Ignore data and model folders
+data/
+models/
+
+# Ignore pickle/model files anywhere
+*.pkl
+
+# Optional: ignore Python cache
+__pycache__/
+*.py[cod]
+
+# Ignore environment files (optional)
+.env
+*.env
